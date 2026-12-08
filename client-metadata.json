@@ -1,0 +1,14 @@
+{
+ "client_name": "probe-cimd",
+ "redirect_uris": [
+  "https://shop.app/mcp"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "client_id": "https://raw.githubusercontent.com/zannbryan/cimd-probe-2612/main/client-metadata.json"
+}
